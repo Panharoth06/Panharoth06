@@ -1,8 +1,8 @@
 {
   "login": "Panharoth06",
-  "generatedAt": "2026-11-29T13:31:38Z",
+  "generatedAt": "2026-11-30T15:41:49Z",
   "totals": {
-    "contributions": 1535,
+    "contributions": 1534,
     "currentStreak": 6,
     "longestStreak": 35,
     "activeDays": 178,
@@ -11,7 +11,7 @@
     "stars": 5
   },
   "calendar": {
-    "total": 1535,
+    "total": 1534,
     "weeks": [
       {
         "days": [
@@ -2047,6 +2047,11 @@
             "date": "2026-11-29",
             "count": 6,
             "weekday": 0
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "weekday": 1
           }
         ]
       }
@@ -2081,38 +2086,38 @@
   ],
   "recent": [
     {
+      "type": "Push",
+      "label": "Pushed commits",
+      "repo": "Panharoth06/hako",
+      "date": "2026-11-27T14:09:28Z",
+      "url": "https://github.com/Panharoth06/hako"
+    },
+    {
       "type": "Create",
-      "label": "Created branch main",
-      "repo": "Panharoth06/hako",
-      "date": "2026-11-27T08:05:47Z",
-      "url": "https://github.com/Panharoth06/hako"
-    },
-    {
-      "type": "PullRequest",
-      "label": "Merged pull request #2",
+      "label": "Created branch feat/landing-layout-consistency",
       "repo": "Panharoth06/hako-web",
-      "date": "2026-11-29T02:09:21Z",
-      "url": "https://github.com/Panharoth06/hako-web"
-    },
-    {
-      "type": "PullRequest",
-      "label": "Merged pull request #1",
-      "repo": "Panharoth06/hako",
-      "date": "2026-11-29T01:49:43Z",
-      "url": "https://github.com/Panharoth06/hako"
-    },
-    {
-      "type": "PullRequest",
-      "label": "Merged pull request #1",
-      "repo": "Panharoth06/hako-web",
-      "date": "2026-11-28T15:12:49Z",
+      "date": "2026-11-29T02:07:01Z",
       "url": "https://github.com/Panharoth06/hako-web"
     },
     {
       "type": "Push",
       "label": "Pushed commits",
       "repo": "Panharoth06/homebrew-tap",
-      "date": "2026-11-27T15:02:15Z",
+      "date": "2026-11-29T02:25:34Z",
+      "url": "https://github.com/Panharoth06/homebrew-tap"
+    },
+    {
+      "type": "Create",
+      "label": "Created branch fix/desktop-layout-and-events",
+      "repo": "Panharoth06/hako",
+      "date": "2026-11-29T01:47:58Z",
+      "url": "https://github.com/Panharoth06/hako"
+    },
+    {
+      "type": "Create",
+      "label": "Created branch main",
+      "repo": "Panharoth06/homebrew-tap",
+      "date": "2026-11-27T13:48:46Z",
       "url": "https://github.com/Panharoth06/homebrew-tap"
     }
   ]
