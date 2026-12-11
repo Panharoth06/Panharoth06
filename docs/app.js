@@ -19,10 +19,10 @@
   const rootStyle = plate ? plate.style : null;
   const THEME_KEY = 'field-report-theme';
   const DEFAULT_LABEL = 'Pointer fix';
-  const PROJECTS = ['raiwall', 'document-verification-backend', 'code-compass-backend'];
+  const PROJECTS = ['raiwall', 'hako', 'code-compass-backend'];
   const PROJECT_NAMES = {
     raiwall: 'raiwall',
-    'document-verification-backend': 'Document verification',
+    hako: 'Hako',
     'code-compass-backend': 'CodeCompass'
   };
 

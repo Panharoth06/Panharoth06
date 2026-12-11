@@ -125,10 +125,10 @@ def work_plate(theme: str, palette: dict) -> str:
             "GO · CADDY · VUE",
         ),
         (
-            "Document verification",
-            "Tamper-evident certificate issuance and verification. Playwright renders the "
-            "document; a SHA-256 digest proves it has not changed since.",
-            "JAVA 21 · SPRING BOOT · POSTGRESQL · PLAYWRIGHT",
+            "Hako",
+            "Local-first desktop app for monitoring and managing Docker on remote Linux "
+            "servers. SSH or mTLS, a tiny Go agent, no cloud backend.",
+            "VUE · TYPESCRIPT · TAURI · GO · GRPC",
         ),
         (
             "CodeCompass",
@@ -141,7 +141,7 @@ def work_plate(theme: str, palette: dict) -> str:
     parts = shell(
         palette,
         height,
-        "Selected work — raiwall, Document verification, CodeCompass",
+        "Selected work — raiwall, Hako, CodeCompass",
         "Three public repositories set as Field Report entries.",
         "SELECTED WORK / 03 ENTRIES",
         "THREE PUBLIC REPOSITORIES",

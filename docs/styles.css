@@ -582,7 +582,7 @@ h1 span:nth-child(2) {
   top: 39.402%;
 }
 
-.node--document {
+.node--hako {
   left: 46.722%;
   top: 81.192%;
 }
@@ -613,7 +613,7 @@ h1 span:nth-child(2) {
   transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 
-.node--document .node-tag {
+.node--hako .node-tag {
   bottom: auto;
   top: calc(100% + 1px);
 }
