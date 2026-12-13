@@ -1,11 +1,11 @@
 {
   "login": "Panharoth06",
-  "generatedAt": "2026-12-12T19:48:16Z",
+  "generatedAt": "2026-12-13T19:13:42Z",
   "totals": {
     "contributions": 1764,
-    "currentStreak": 18,
+    "currentStreak": 0,
     "longestStreak": 35,
-    "activeDays": 187,
+    "activeDays": 186,
     "bestDay": 113,
     "publicProjects": 61,
     "stars": 6
@@ -13,45 +13,6 @@
   "calendar": {
     "total": 1764,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-08",
-            "count": 0,
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-09",
-            "count": 1,
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-10",
-            "count": 0,
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-11",
-            "count": 0,
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-12",
-            "count": 0,
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-13",
-            "count": 0,
-            "weekday": 6
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2077,6 +2038,15 @@
             "date": "2026-12-12",
             "count": 0,
             "weekday": 6
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 0,
+            "weekday": 0
           }
         ]
       }
